@@ -1,4 +1,3 @@
-%%writefile app.py
 import re
 import html
 import joblib
@@ -14,7 +13,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# fungsi translasi otomatis ke bahasa inggris agar sesuai dengan vocabulary model coursera
+# translasi otomatis ke bahasa inggris agar sesuai dengan vocabulary model coursera
 def terjemahkan_ke_inggris(teks):
     try:
         hasil = GoogleTranslator(source="auto", target="en").translate(str(teks))
